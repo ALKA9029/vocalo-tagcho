@@ -1,5 +1,36 @@
 [
  {
+  "id": "UCirbuk79YaCevtuEvu2wERA",
+  "added": "2026-11-24T15:07:55.287Z",
+  "name": "KAITO",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-03T11:00:10Z"
+ },
+ {
+  "id": "UCgP3GbgbuVzAhlctGU5yuPA",
+  "name": "キタニタツヤ / Tatsuya Kitani",
+  "added": "2026-10-09T12:06:54.468Z",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-03T11:00:02Z",
+  "pinned": true
+ },
+ {
+  "id": "UCcvLSRIWJIAGFDyWtzkbiHA",
+  "name": "marasy8",
+  "added": "2026-10-09T12:06:54.468Z",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-03T09:35:04Z",
+  "pinned": true
+ },
+ {
+  "id": "UCJwGWV914kBlV4dKRn7AEFA",
+  "name": "Hatsune Miku",
+  "added": "2026-10-09T12:06:54.468Z",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-03T09:00:10Z",
+  "pinned": true
+ },
+ {
   "id": "UCppX_ySn7U3ervHuayE0EVw",
   "added": "2026-10-09T12:20:22.450Z",
   "name": "東京真中",
@@ -8,19 +39,19 @@
   "pinned": true
  },
  {
+  "id": "UCBb5MFI8eGqQPu1ryyK59Cg",
+  "added": "2026-10-27T14:15:52.733Z",
+  "name": "ともち / tomochi - piano cover",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-02T10:15:10Z",
+  "pinned": true
+ },
+ {
   "id": "UCxOrliMnPTnsRb4GQNjfo4Q",
   "added": "2026-10-27T14:15:52.733Z",
   "name": "monet",
   "genre": "ボカロ",
   "lastHit": "2026-12-02T09:00:10Z",
-  "pinned": true
- },
- {
-  "id": "UCgP3GbgbuVzAhlctGU5yuPA",
-  "name": "キタニタツヤ / Tatsuya Kitani",
-  "added": "2026-10-09T12:06:54.468Z",
-  "genre": "ボカロ",
-  "lastHit": "2026-12-01T11:00:38Z",
   "pinned": true
  },
  {
@@ -52,14 +83,6 @@
   "name": "Camellia Official",
   "genre": "ボカロ",
   "lastHit": "2026-11-29T15:00:10Z",
-  "pinned": true
- },
- {
-  "id": "UCcvLSRIWJIAGFDyWtzkbiHA",
-  "name": "marasy8",
-  "added": "2026-10-09T12:06:54.468Z",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-29T13:26:39Z",
   "pinned": true
  },
  {
@@ -120,6 +143,13 @@
   "lastHit": "2026-11-27T11:00:32Z"
  },
  {
+  "id": "UCQRL1iH5UOvm-fMjybznK5w",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "幽 / Yuu",
+  "genre": "ボカロ",
+  "lastHit": "2026-11-27T11:00:23Z"
+ },
+ {
   "id": "UCBMROCMb9d2xl8fEC6_-hcw",
   "added": "2026-11-28T15:07:48.745Z",
   "name": "kr-KuuRa",
@@ -135,12 +165,11 @@
   "pinned": true
  },
  {
-  "id": "UCBb5MFI8eGqQPu1ryyK59Cg",
-  "added": "2026-10-27T14:15:52.733Z",
-  "name": "ともち / tomochi - piano cover",
+  "id": "UCrtf4vfR9gHClviQ4ds5CUQ",
+  "added": "2026-12-02T15:07:36.238Z",
+  "name": "クランとリオン【初心者向けDTM動画】",
   "genre": "ボカロ",
-  "lastHit": "2026-11-27T10:15:31Z",
-  "pinned": true
+  "lastHit": "2026-11-27T10:00:26Z"
  },
  {
   "id": "UC80ttKvARb7Gslo7AgPOZeA",
@@ -164,13 +193,6 @@
   "name": "コウプロ",
   "genre": "ボカロ",
   "lastHit": "2026-11-27T10:00:06Z"
- },
- {
-  "id": "UCrtf4vfR9gHClviQ4ds5CUQ",
-  "added": "2026-12-02T15:07:36.238Z",
-  "name": "クランとリオン【初心者向けDTM動画】",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-26T10:00:33Z"
  },
  {
   "id": "UC-E9tTVPafGDPDwxXd-GtPw",
@@ -309,13 +331,6 @@
   "name": "鯖頭",
   "genre": "ボカロ",
   "lastHit": "2026-11-23T11:00:34Z"
- },
- {
-  "id": "UCirbuk79YaCevtuEvu2wERA",
-  "added": "2026-11-24T15:07:55.287Z",
-  "name": "KAITO",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-23T11:00:11Z"
  },
  {
   "id": "UC1QMBbHe2AgLC4ozI-jdXJQ",
@@ -653,14 +668,6 @@
   "name": "THE LUV BUGS",
   "genre": "ボカロ",
   "lastHit": "2026-11-11T10:00:06Z",
-  "pinned": true
- },
- {
-  "id": "UCJwGWV914kBlV4dKRn7AEFA",
-  "name": "Hatsune Miku",
-  "added": "2026-10-09T12:06:54.468Z",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-11T09:00:11Z",
   "pinned": true
  },
  {
@@ -1521,11 +1528,27 @@
   "pinned": true
  },
  {
-  "id": "UCHGKS3VDKxu3N1u9naM0XYA",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "すりぃ",
-  "genre": "ボカロ",
-  "lastHit": "2025-10-21T09:30:06Z",
+  "id": "UCyGlD1rZjYGs8IjEfA4Kf3A",
+  "added": "2026-12-02T15:07:36.238Z",
+  "name": "NEO GENESIS",
+  "genre": "J-POP",
+  "lastHit": "2026-12-03T09:00:10Z",
+  "pinned": true
+ },
+ {
+  "id": "UC_A_w2KhC3emxNZWQ3pYpfQ",
+  "added": "2026-11-06T20:55:26.741Z",
+  "name": "FlyingDog",
+  "genre": "アニソン",
+  "lastHit": "2026-12-02T15:00:09Z",
+  "pinned": true
+ },
+ {
+  "id": "UChVflUz2J_jaaqYjXqvpmQA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "iLiFE!【あいらいふ】",
+  "genre": "J-POP",
+  "lastHit": "2026-12-02T14:47:53Z",
   "pinned": true
  },
  {
@@ -1535,6 +1558,37 @@
   "genre": "アニソン",
   "lastHit": "2026-12-02T13:00:10Z",
   "pinned": true
+ },
+ {
+  "id": "UCWDA90eEvGBgtbOM997aStw",
+  "added": "2026-10-11T21:32:47.826Z",
+  "name": "Ryoji Takarabe財部亮治",
+  "genre": "アニソン",
+  "lastHit": "2026-12-02T12:00:11Z",
+  "pinned": true
+ },
+ {
+  "id": "UCW8Q9LBGGBgK6a-u0C0h95A",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "KAWAII LAB.",
+  "genre": "J-POP",
+  "lastHit": "2026-12-02T12:00:09Z",
+  "pinned": true
+ },
+ {
+  "id": "UCzRUSFIF_plgY0a7u7TulEQ",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "FZMZ Official",
+  "genre": "アニソン",
+  "lastHit": "2026-12-02T11:00:11Z",
+  "pinned": true
+ },
+ {
+  "id": "UCQ6Br7m6vP61FZvjv4lwR5w",
+  "added": "2026-11-11T15:08:37.767Z",
+  "name": "私立恵比寿中学",
+  "genre": "J-POP",
+  "lastHit": "2026-12-02T11:00:01Z"
  },
  {
   "id": "UCDpX_q4mlkbuPJbY6h62eHQ",
@@ -1558,6 +1612,14 @@
   "name": "Rei Ch. 悠針れい",
   "genre": "J-POP",
   "lastHit": "2026-12-02T09:30:39Z"
+ },
+ {
+  "id": "UC5HwceAVbRH7sKrmucI5onQ",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "Penthouse",
+  "genre": "アニソン",
+  "lastHit": "2026-12-02T08:30:04Z",
+  "pinned": true
  },
  {
   "id": "UCsmXiDP8S40uBeJYxvyulmA",
@@ -1610,7 +1672,8 @@
   "added": "2026-12-02T15:07:36.238Z",
   "name": "ゴールデンボンバー公式",
   "genre": "J-POP",
-  "lastHit": "2026-12-01T11:00:37Z"
+  "lastHit": "2026-12-01T11:00:37Z",
+  "pinned": true
  },
  {
   "id": "UCNMbL86u5LBeO_BWHp5pJ5g",
@@ -1637,6 +1700,13 @@
   "pinned": true
  },
  {
+  "id": "UCJsXnA-3XLnSVYhzgBVOWYA",
+  "added": "2026-11-27T15:08:06.390Z",
+  "name": "Tokyo Arrangers",
+  "genre": "J-POP",
+  "lastHit": "2026-12-01T09:33:04Z"
+ },
+ {
   "id": "UCqGeb04uIKqgiYFYP9YGBNw",
   "added": "2026-12-02T15:07:36.238Z",
   "name": "世良こたる / SeraKotaru",
@@ -1650,13 +1720,6 @@
   "genre": "アニソン",
   "lastHit": "2026-12-01T09:00:17Z",
   "pinned": true
- },
- {
-  "id": "UCyGlD1rZjYGs8IjEfA4Kf3A",
-  "added": "2026-12-02T15:07:36.238Z",
-  "name": "NEO GENESIS",
-  "genre": "J-POP",
-  "lastHit": "2026-12-01T09:00:08Z"
  },
  {
   "id": "UCA1WrzBKw8BvPg1KUxejOiQ",
@@ -1704,12 +1767,26 @@
   "lastHit": "2026-11-30T13:00:07Z"
  },
  {
+  "id": "UC0HX1e5jJnhN5Xn0epV2wzA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "MEDA",
+  "genre": "J-POP",
+  "lastHit": "2026-11-30T13:00:07Z"
+ },
+ {
   "id": "UCWPDq5P9K2hNKFaN5WSfclw",
   "added": "2026-11-21T15:07:03.488Z",
   "name": "HANA official",
   "genre": "J-POP",
   "lastHit": "2026-11-30T12:00:29Z",
   "pinned": true
+ },
+ {
+  "id": "UC5oDZCiJAGYAExDomYzyw1A",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "リンドウネイロ -RindoNeiro-",
+  "genre": "J-POP",
+  "lastHit": "2026-11-30T11:00:25Z"
  },
  {
   "id": "UCJqZqwcnmXJNzFpdwXuOB-w",
@@ -1725,6 +1802,13 @@
   "genre": "アニソン",
   "lastHit": "2026-11-30T11:00:17Z",
   "pinned": true
+ },
+ {
+  "id": "UCljNmsiuZlaES31oGC6MyAw",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "TokyoNight & Nostalgia Music",
+  "genre": "J-POP",
+  "lastHit": "2026-11-30T10:58:50Z"
  },
  {
   "id": "UCKZRL75vTjqbgd0WVdqF3Qg",
@@ -1832,6 +1916,14 @@
   "lastHit": "2026-11-29T10:30:06Z"
  },
  {
+  "id": "UCoOUTxw6ZIG9nftvUL5oZsQ",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "nanami_official",
+  "genre": "アニソン",
+  "lastHit": "2026-11-29T09:30:23Z",
+  "pinned": true
+ },
+ {
   "id": "UC8yjkVmGKbonpskqWlwgrsQ",
   "added": "2026-11-20T15:08:43.376Z",
   "name": "4YN しゆん【騎士X】",
@@ -1852,6 +1944,13 @@
   "name": "暇木りん‣ジラ / Itomaki Rinn GIRRA CH.",
   "genre": "J-POP",
   "lastHit": "2026-11-29T03:00:09Z"
+ },
+ {
+  "id": "UCAVN5dtZ4R24pKPFIi04i9A",
+  "added": "2026-11-30T15:08:01.199Z",
+  "name": "MissTune CHANNEL",
+  "genre": "J-POP",
+  "lastHit": "2026-11-29T02:49:43Z"
  },
  {
   "id": "UC_qmQbqvW6UES3NT780l2Pg",
@@ -1881,14 +1980,6 @@
   "name": "YOASOBI",
   "genre": "アニソン",
   "lastHit": "2026-11-28T12:00:09Z",
-  "pinned": true
- },
- {
-  "id": "UCWDA90eEvGBgtbOM997aStw",
-  "added": "2026-10-11T21:32:47.826Z",
-  "name": "Ryoji Takarabe財部亮治",
-  "genre": "アニソン",
-  "lastHit": "2026-11-28T12:00:07Z",
   "pinned": true
  },
  {
@@ -1937,6 +2028,13 @@
   "genre": "アニソン",
   "lastHit": "2026-11-28T10:30:37Z",
   "pinned": true
+ },
+ {
+  "id": "UCuvYHCPdMxfvjW_F9w5LmRA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "NUROJUNK",
+  "genre": "J-POP",
+  "lastHit": "2026-11-28T10:30:07Z"
  },
  {
   "id": "UCjooy4G0O8D-4KkE1SWr5Jg",
@@ -2000,13 +2098,6 @@
   "lastHit": "2026-11-28T09:57:24Z"
  },
  {
-  "id": "UCJsXnA-3XLnSVYhzgBVOWYA",
-  "added": "2026-11-27T15:08:06.390Z",
-  "name": "Tokyo Arrangers",
-  "genre": "J-POP",
-  "lastHit": "2026-11-28T09:57:17Z"
- },
- {
   "id": "UCteQu36NWN_mFKurDWKJ8gQ",
   "added": "2026-12-02T15:07:36.238Z",
   "name": "Ace Symphony",
@@ -2059,6 +2150,14 @@
   "lastHit": "2026-11-28T06:00:02Z"
  },
  {
+  "id": "UCGGJd1m4lzDzYAqjVYLI8MA",
+  "added": "2026-10-19T13:19:55.145Z",
+  "name": "Rika Chan",
+  "genre": "J-POP",
+  "lastHit": "2026-11-28T04:59:59Z",
+  "pinned": true
+ },
+ {
   "id": "UCB0_V1QWvmtvtTnpApPEIFg",
   "added": "2026-12-01T15:08:01.931Z",
   "name": "AI Lyrics Cinema Japan",
@@ -2079,6 +2178,13 @@
   "name": "angels",
   "genre": "J-POP",
   "lastHit": "2026-11-28T01:00:24Z"
+ },
+ {
+  "id": "UCKsBn97NsbI1Vj466C6jLYQ",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "人生山あり(^谷^)あり",
+  "genre": "J-POP",
+  "lastHit": "2026-11-27T22:50:45Z"
  },
  {
   "id": "UC34yDnq7cs_4TQZF9jCZuJA",
@@ -2110,6 +2216,21 @@
   "name": "RUNE999",
   "genre": "J-POP",
   "lastHit": "2026-11-27T12:02:02Z"
+ },
+ {
+  "id": "UCpZrfGf1zO3u3v2kul2UqIA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "次世代への手紙　80s-90s Japanese POP",
+  "genre": "J-POP",
+  "lastHit": "2026-11-27T12:00:24Z"
+ },
+ {
+  "id": "UCZ9DY_FlqUYh45R0uSmOIgA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "ポルカドットスティングレイ",
+  "genre": "アニソン",
+  "lastHit": "2026-11-27T12:00:12Z",
+  "pinned": true
  },
  {
   "id": "UCnnxfjgEZ39GSMiteFSiXoA",
@@ -2147,6 +2268,13 @@
   "name": "あたたかくなる",
   "genre": "J-POP",
   "lastHit": "2026-11-27T11:00:08Z"
+ },
+ {
+  "id": "UCQdVmdzEr4_10suppEs9_rw",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "テディアンドロイド【公式】",
+  "genre": "J-POP",
+  "lastHit": "2026-11-27T11:00:01Z"
  },
  {
   "id": "UC-eqIaDajkyGO02KgZZwWTw",
@@ -2204,6 +2332,14 @@
   "name": "ジュニアCHANNEL",
   "genre": "J-POP",
   "lastHit": "2026-11-27T09:00:37Z"
+ },
+ {
+  "id": "UCQRFIv3m_VifnA91h-5J5ng",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "un:c",
+  "genre": "アニソン",
+  "lastHit": "2026-11-27T09:00:37Z",
+  "pinned": true
  },
  {
   "id": "UC9GrbObex7zkJPmLxD81d3g",
@@ -2319,13 +2455,6 @@
   "pinned": true
  },
  {
-  "id": "UCQ6Br7m6vP61FZvjv4lwR5w",
-  "added": "2026-11-11T15:08:37.767Z",
-  "name": "私立恵比寿中学",
-  "genre": "J-POP",
-  "lastHit": "2026-11-26T09:00:32Z"
- },
- {
   "id": "UCli_j3KPGhsF1Mv1AK17UPA",
   "added": "2026-11-28T15:07:48.745Z",
   "name": "サカナクション sakanaction",
@@ -2364,14 +2493,6 @@
   "pinned": true
  },
  {
-  "id": "UC_A_w2KhC3emxNZWQ3pYpfQ",
-  "added": "2026-11-06T20:55:26.741Z",
-  "name": "FlyingDog",
-  "genre": "アニソン",
-  "lastHit": "2026-11-25T15:00:09Z",
-  "pinned": true
- },
- {
   "id": "UCspv01oxUFf_MTSipURRhkA",
   "added": "2026-11-29T15:07:37.025Z",
   "name": "Kanae Channel",
@@ -2385,6 +2506,13 @@
   "name": "黒薔夜ろーざ / Kokuriyo Rosa",
   "genre": "J-POP",
   "lastHit": "2026-11-25T13:00:07Z"
+ },
+ {
+  "id": "UCrReRqMJTz-ktKuY7LUgP6A",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "MIRAGE OVERDRIVE JP",
+  "genre": "J-POP",
+  "lastHit": "2026-11-25T12:48:03Z"
  },
  {
   "id": "UCo7TRj3cS-f_1D9ZDmuTsjw",
@@ -2661,13 +2789,6 @@
   "lastHit": "2026-11-23T08:00:07Z"
  },
  {
-  "id": "UCAVN5dtZ4R24pKPFIi04i9A",
-  "added": "2026-11-30T15:08:01.199Z",
-  "name": "MissTune CHANNEL",
-  "genre": "J-POP",
-  "lastHit": "2026-11-23T01:48:13Z"
- },
- {
   "id": "UCIUIex6hsvxf-5Bw2r5oEnQ",
   "added": "2026-10-17T21:45:11.252Z",
   "name": "さばとP",
@@ -2740,6 +2861,13 @@
   "name": "FISH Sakana",
   "genre": "J-POP",
   "lastHit": "2026-11-21T15:26:28Z"
+ },
+ {
+  "id": "UC3WcZGesm8ozwb4LS72aXyA",
+  "added": "2026-12-03T15:07:53.813Z",
+  "name": "胡虎あくび /kotora aqbi",
+  "genre": "J-POP",
+  "lastHit": "2026-11-21T15:00:10Z"
  },
  {
   "id": "UCtImQhAO8zmW5NhdXRBZ8kg",
@@ -2848,14 +2976,6 @@
   "lastHit": "2026-11-21T07:45:26Z"
  },
  {
-  "id": "UCGGJd1m4lzDzYAqjVYLI8MA",
-  "added": "2026-10-19T13:19:55.145Z",
-  "name": "Rika Chan",
-  "genre": "J-POP",
-  "lastHit": "2026-11-21T05:09:43Z",
-  "pinned": true
- },
- {
   "id": "UCjlifcVO6r-V5RSh3eB1lLg",
   "added": "2026-11-21T15:07:03.488Z",
   "name": "supercell - Topic",
@@ -2873,7 +2993,7 @@
   "id": "UCqXxS-9x9Ha_UiH6hG4kh5Q",
   "added": "2026-11-22T15:06:54.024Z",
   "name": "緋八マナ / Hibachi Mana【にじさんじ】",
-  "genre": "J-POP",
+  "genre": "アニソン",
   "lastHit": "2026-11-20T15:00:10Z",
   "pinned": true
  },
@@ -2905,127 +3025,5 @@
   "name": "JAM Project Official Channel",
   "genre": "アニソン",
   "lastHit": "2026-11-20T12:00:22Z"
- },
- {
-  "id": "UCQYwIUCLqFoin7lHKmePjJw",
-  "added": "2026-11-22T15:06:54.024Z",
-  "name": "Klara Charmwood 【NIJISANJI EN】",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T12:00:08Z"
- },
- {
-  "id": "UCjKPgy9YPt16z8AFMi-TLeA",
-  "added": "2026-11-02T11:24:10.212Z",
-  "name": "ゆらぎゆら / YuragiYura🌙🫧",
-  "genre": "アニソン",
-  "lastHit": "2026-11-20T12:00:06Z",
-  "pinned": true
- },
- {
-  "id": "UCMQAS6p5-JgkVwklKRjTbag",
-  "added": "2026-11-22T15:06:54.024Z",
-  "name": "すりぃ",
-  "genre": "アニソン",
-  "lastHit": "2026-11-20T11:00:35Z",
-  "pinned": true
- },
- {
-  "id": "UCCy_q-N7F2FOIZ6ZggHIAKg",
-  "added": "2026-10-09T12:23:27.151Z",
-  "name": "Sony Music (Japan)",
-  "genre": "アニソン",
-  "lastHit": "2026-11-20T11:00:29Z",
-  "pinned": true
- },
- {
-  "id": "UCDZhwvygxVId0deBAfD3eTA",
-  "added": "2026-11-25T15:07:59.903Z",
-  "name": "余白_モノクローム⌇Yohaku_Ch.",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T11:00:10Z",
-  "pinned": true
- },
- {
-  "id": "UCiphSlsDcJJQ7mDqR9Q3SdA",
-  "added": "2026-11-20T15:08:43.376Z",
-  "name": "3SKM",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T11:00:09Z"
- },
- {
-  "id": "UCVpaaZ-p7GTTFEDR_NCnfNg",
-  "added": "2026-10-09T16:13:05.586Z",
-  "name": "成人男性三人組 Official",
-  "genre": "アニソン",
-  "lastHit": "2026-11-20T11:00:09Z",
-  "pinned": true
- },
- {
-  "id": "UCTwKpp4T5n1wyxLVf-cD4ew",
-  "added": "2026-11-19T22:47:45.814Z",
-  "name": "汐れいら",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T11:00:07Z"
- },
- {
-  "id": "UCFvSFbT8okMrpuFxBEIB2lg",
-  "name": "M!LK",
-  "added": "2026-10-09T12:06:54.468Z",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T11:00:05Z",
-  "pinned": true
- },
- {
-  "id": "UCSkg7Vl7_7hbJjLwnjA-6sg",
-  "added": "2026-11-21T15:07:03.488Z",
-  "name": "Ryo Higuchi",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T10:00:40Z"
- },
- {
-  "id": "UCbYudqa-s15Y_cwpSdTdr5w",
-  "added": "2026-12-01T15:08:01.931Z",
-  "name": "さんたさん",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T10:00:34Z"
- },
- {
-  "id": "UCcg_rvE-fU2tATMwBAxW9bA",
-  "added": "2026-11-23T15:09:03.092Z",
-  "name": "ヤングスキニー",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T10:00:31Z",
-  "pinned": true
- },
- {
-  "id": "UCeGendL8CO5RkffB6IFwHow",
-  "added": "2026-11-22T15:06:54.024Z",
-  "name": "セフィナ / Seffyna【にじさんじ】",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T10:00:27Z",
-  "pinned": true
- },
- {
-  "id": "UC-6rZgmxZSIbq786j3RD5ow",
-  "added": "2026-11-20T15:08:43.376Z",
-  "name": "レオス・ヴィンセント / Leos.Vincent【にじさんじ】",
-  "genre": "アニソン",
-  "lastHit": "2026-11-20T10:00:06Z",
-  "pinned": true
- },
- {
-  "id": "UCH1pLSlMRX-nSOcK4SS8Q2Q",
-  "added": "2026-11-21T15:07:03.488Z",
-  "name": "Haru.jpg@転載NG",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T09:00:24Z"
- },
- {
-  "id": "UCg82FPlhVT-jcsXZmFkub4w",
-  "added": "2026-11-23T15:09:03.092Z",
-  "name": "THA BLUE HERB RECORDINGS",
-  "genre": "J-POP",
-  "lastHit": "2026-11-20T08:59:46Z",
-  "pinned": true
  }
 ]
