@@ -1,5 +1,13 @@
 [
  {
+  "id": "UCAaGaynFpku5cAx6OOSrW-w",
+  "added": "2026-10-09T12:20:22.450Z",
+  "name": "HoneyWorks OFFICIAL",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-04T12:00:37Z",
+  "pinned": true
+ },
+ {
   "id": "UCGGY3oTOQ9g9FCu9hLFJsqw",
   "added": "2026-10-27T14:15:52.733Z",
   "name": "*Luna",
@@ -13,6 +21,28 @@
   "name": "Chenomio",
   "genre": "ボカロ",
   "lastHit": "2026-12-04T11:00:02Z",
+  "pinned": true
+ },
+ {
+  "id": "UCQdVTf3gBPy0X95QB2ZQ4TQ",
+  "added": "2026-12-05T01:13:26.348Z",
+  "name": "クワガタP / kuwagataP",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-04T10:00:21Z"
+ },
+ {
+  "id": "UCv4rbHnDlWSHQypEFHtU1eA",
+  "added": "2026-12-05T01:13:26.348Z",
+  "name": "ko․yo / tokomodo",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-04T10:00:16Z"
+ },
+ {
+  "id": "UCeBuESc6vN_IiFR3je4NYTg",
+  "added": "2026-10-09T12:20:22.450Z",
+  "name": "雨良 Amala",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-04T10:00:09Z",
   "pinned": true
  },
  {
@@ -371,14 +401,6 @@
   "lastHit": "2026-11-23T12:00:48Z"
  },
  {
-  "id": "UCAaGaynFpku5cAx6OOSrW-w",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "HoneyWorks OFFICIAL",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-23T12:00:21Z",
-  "pinned": true
- },
- {
   "id": "UCMGeKcbfk7KonChttx9S_4g",
   "added": "2026-11-26T12:21:18.426Z",
   "name": "Lichia",
@@ -728,14 +750,6 @@
   "name": "VOCALOID",
   "genre": "ボカロ",
   "lastHit": "2026-11-11T06:03:08Z"
- },
- {
-  "id": "UCeBuESc6vN_IiFR3je4NYTg",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "雨良 Amala",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-10T10:00:10Z",
-  "pinned": true
  },
  {
   "id": "UC2BQf2Ltm6RGWzA9BnEFFgg",
@@ -1508,27 +1522,19 @@
   "pinned": true
  },
  {
-  "id": "UCjuAuVO76nZ0mjYzdz3961Q",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "ルシノ / rusino",
-  "genre": "ボカロ",
-  "lastHit": "2025-12-18T10:01:13Z",
-  "pinned": true
- },
- {
-  "id": "UC9ToLHHwCnQ8yDXMqd_-pSQ",
-  "added": "2026-10-27T14:15:52.733Z",
-  "name": "ポッコトッコ",
-  "genre": "ボカロ",
-  "lastHit": "2025-11-22T10:00:50Z",
-  "pinned": true
- },
- {
   "id": "UC9zY_E8mcAo_Oq772LEZq8Q",
   "name": "THE FIRST TAKE",
   "added": "2026-10-09T12:06:54.468Z",
   "genre": "アニソン",
   "lastHit": "2026-12-04T13:00:09Z",
+  "pinned": true
+ },
+ {
+  "id": "UCWDA90eEvGBgtbOM997aStw",
+  "added": "2026-10-11T21:32:47.826Z",
+  "name": "Ryoji Takarabe財部亮治",
+  "genre": "アニソン",
+  "lastHit": "2026-12-04T12:15:06Z",
   "pinned": true
  },
  {
@@ -1556,11 +1562,27 @@
   "pinned": true
  },
  {
+  "id": "UCyGlD1rZjYGs8IjEfA4Kf3A",
+  "added": "2026-12-02T15:07:36.238Z",
+  "name": "NEO GENESIS",
+  "genre": "J-POP",
+  "lastHit": "2026-12-04T09:00:10Z",
+  "pinned": true
+ },
+ {
   "id": "UC2JzylaIF8qeowc7-5VwwmA",
   "added": "2026-12-04T15:06:53.220Z",
   "name": "美波",
   "genre": "アニソン",
   "lastHit": "2026-12-03T15:00:10Z",
+  "pinned": true
+ },
+ {
+  "id": "UC8T8_deSUS97DWZeKO_TL9Q",
+  "added": "2026-10-22T21:48:45.712Z",
+  "name": "NHK MUSIC",
+  "genre": "アニソン",
+  "lastHit": "2026-12-03T12:30:33Z",
   "pinned": true
  },
  {
@@ -1619,14 +1641,6 @@
   "pinned": true
  },
  {
-  "id": "UCyGlD1rZjYGs8IjEfA4Kf3A",
-  "added": "2026-12-02T15:07:36.238Z",
-  "name": "NEO GENESIS",
-  "genre": "J-POP",
-  "lastHit": "2026-12-03T09:00:10Z",
-  "pinned": true
- },
- {
   "id": "UCA1WrzBKw8BvPg1KUxejOiQ",
   "added": "2026-11-10T15:05:23.320Z",
   "name": "音楽チャートの世界",
@@ -1648,14 +1662,6 @@
   "name": "iLiFE!【あいらいふ】",
   "genre": "J-POP",
   "lastHit": "2026-12-02T14:47:53Z",
-  "pinned": true
- },
- {
-  "id": "UCWDA90eEvGBgtbOM997aStw",
-  "added": "2026-10-11T21:32:47.826Z",
-  "name": "Ryoji Takarabe財部亮治",
-  "genre": "アニソン",
-  "lastHit": "2026-12-02T12:00:11Z",
   "pinned": true
  },
  {
@@ -1688,14 +1694,6 @@
   "name": "私立恵比寿中学",
   "genre": "J-POP",
   "lastHit": "2026-12-02T11:00:01Z"
- },
- {
-  "id": "UC8T8_deSUS97DWZeKO_TL9Q",
-  "added": "2026-10-22T21:48:45.712Z",
-  "name": "NHK MUSIC",
-  "genre": "アニソン",
-  "lastHit": "2026-12-02T10:00:38Z",
-  "pinned": true
  },
  {
   "id": "UCDpX_q4mlkbuPJbY6h62eHQ",
