@@ -1177,6 +1177,13 @@ function stripPerformerTail(items) {
   const lo = x => String(x || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   for (const i of items) {
     if (i.kind !== "本家" || !i.p || !i.t || i.tFixed) continue;
+    // 曲名が歌った人の名前になっていて（「花譜×佐倉綾音」）、タイトルの「」の中に本当の曲名があるとき（「【組曲】花譜×佐倉綾音 #92「あさひ」」）
+    const q = [...String(i.title || "").matchAll(/「([^」]+)」/g)].map(m => m[1]);
+    if (q.length === 1 && lo(q[0]) !== lo(i.t) && lo(i.t).includes(lo(i.p)) && lo(i.p).length >= 2) {
+      if (/[×✕&＆]/.test(i.t)) i.p = i.t;
+      i.t = q[0].trim();
+      continue;
+    }
     const m = i.t.match(/^(.+?)[\s_\-│|]+([^\s]+)$/);
     // 作者名が長すぎる（読み違いの説明文）・前の部分が「Chain of the」「… /」のように途中で切れているときはしない
     if (!m || lo(m[1]).length < 2 || lo(i.p).length > 24 || /\b(of|the|by|and|a|an|in|to|for)$/i.test(m[1].trim()) || /[\/／(（【「『]$/.test(m[1].trim())) continue;

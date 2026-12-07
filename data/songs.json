@@ -7728,8 +7728,8 @@
   "descHead": "大好きな曲を歌わせていただきました\n\n--------------------------------\n乱歩奇譚 Game of Laplace エンディング\n\n作詞：さユり\n作曲：さユり\n編曲：江口亮\n\nTrack：井上 河　https://x.com/Owl1ok\nMixing：北山 俊介 (AnteriorStudio)\nIllust：朝日川日和　https://x.com/asahikawa33\nMovie：夏灯工房　https://x.com/nattodesu_710\nThumbnail：ヤシロキラ　https://x.com/kira_yashiro\n\n†††††††††††††",
   "by": "メーメントヴァニタス",
   "firstSeen": "2026-12-07T15:05:52.343Z",
-  "of": "nico:sm23949660",
-  "p": "けーだっしゅ"
+  "p": "けーだっしゅ",
+  "of": "nico:sm23949660"
  },
  {
   "id": "nico:sm47119286",
@@ -71986,9 +71986,7 @@
   "descHead": "わたしの大切な歌。仮想世界からあなたへ。\n\n---\n\n「ANEMONE」\n歌唱：ヰ世界情緒\n作詞・作曲・編曲：samayuzame\n\n---\n\n2026.11.11 Release\nヰ世界情緒 2DAYS LIVE Blu-ray\n\nhttps://findmestore.thinkr.jp/collections/isekaijoucho_2days-live-bd_revival-plush-toy\n\n--\n\n2026年5月1日・2日にZepp Haneda（TOKYO）にて開催された、ヰ世界情緒 2DAYS LIVE「Flower Closet」「Anima Re:birth」が待望の映",
   "p": "ヰ世界情緒",
   "a": "youtube:UCah4_WVjmr8XA7i5aigwV-Q",
-  "firstSeen": "2026-11-11T15:07:28.920Z",
-  "rm": "yt:25h5UW0vVck",
-  "rv": "LIVE"
+  "firstSeen": "2026-11-11T15:07:28.920Z"
  },
  {
   "id": "yt:o_9jZ1ggEEQ",
@@ -75166,7 +75164,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=RhgsdOoy6Tg",
   "title": "#原因は自分にある。「ラブリーズン」Performance Video",
-  "t": "#原因は自分にある。「ラブリーズン」Performance Video",
+  "t": "ラブリーズン",
   "kind": "本家",
   "g": "J-POP",
   "date": "2026-11-09T12:00:23Z",
@@ -79983,10 +79981,9 @@
   "descHead": "ワクワクが世界を壊す力になる…\n\n------------------------\n\nMC: KMNZ TINA（ https://x.com/kmnztina_ ）\n　　VESPERBELL ヨミ（ https://x.com/vesper_yomi ）\n　　  ‪@VESPERBELL \n\nIllustration：でするな( https://x.com/bekoyashi )\nMovie：KMNZ TINA\nMix：KMNZ TINA\ninst：piano - Myuu( https://x.com/Mi_Yuu____ )\n　　   bass - へくぼき( https://x.com",
   "by": "KMNZ_TINAM",
   "pHint": "まほう",
-  "p": "花譜",
-  "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
-  "firstSeen": "2026-11-10T11:18:50.361Z",
-  "of": "yt:2BWdQcAvP9k"
+  "p": "まほう",
+  "a": "まほう",
+  "firstSeen": "2026-11-10T11:18:50.361Z"
  },
  {
   "id": "yt:HSGBWyoxysU",
@@ -101310,7 +101307,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=gJnOOfMJyqk",
   "title": "【アークナイツ：エンドフィールド】ヰ世界情緒 #76「深海のフレイム」【Official Music Video】",
-  "t": "ヰ世界情緒",
+  "t": "深海のフレイム",
   "kind": "本家",
   "g": "J-POP",
   "date": "2026-07-22T10:00:06Z",
@@ -101324,8 +101321,7 @@
   "p": "ヰ世界情緒",
   "a": "youtube:UCah4_WVjmr8XA7i5aigwV-Q",
   "firstSeen": "2026-10-27T14:07:12.724Z",
-  "seed": true,
-  "dup": "yt:25h5UW0vVck"
+  "seed": true
  },
  {
   "id": "yt:Akx45HCYgf0",
@@ -112385,7 +112381,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=25h5UW0vVck",
   "title": "ヰ世界情緒 #71「永久に枯れぬ花」【Official Music Video】",
-  "t": "ヰ世界情緒",
+  "t": "永久に枯れぬ花",
   "kind": "本家",
   "g": "J-POP",
   "date": "2026-05-01T15:00:06Z",
@@ -237828,7 +237824,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=8Kfx0a0ILGA",
   "title": "【組曲】花譜×羽生まゐご #96「わたしの線香」【オリジナルMV】",
-  "t": "花譜×羽生まゐご",
+  "t": "わたしの線香",
   "kind": "本家",
   "g": "J-POP",
   "date": "2022-02-23T11:00:18Z",
@@ -237845,7 +237841,7 @@
   "uploaderId": "UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "uploader": "花譜 -KAF-",
   "descHead": "花譜がリアルのアーティスト&コンポーザーを中心としたコラボレーション企画「組曲」を始動。\n第五弾コラボは羽生まゐご楽曲提供による「わたしの線香」を2/23配信リリース。\n\noffvo：https://piapro.jp/t/pauL\n────────────\n組曲第五弾\n花譜×羽生まゐご\n「わたしの線香」\n2022年2月23日配信リリース\n\n歌唱／花譜\n作詞・作曲・編曲／羽生まゐご\n\nDirector : Ren Suzumoto \nGraphic design : reiya\nProducer：Hideyuki Negishi\n\nExecutive Producer：PIEDPIPER\nPr",
-  "p": "花譜",
+  "p": "花譜×羽生まゐご",
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "firstSeen": "2026-10-27T14:07:12.837Z",
   "seed": true
@@ -243764,7 +243760,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=88VEBN7QIoo",
   "title": "【組曲】花譜×佐倉綾音 #92「あさひ」【オリジナルMV】",
-  "t": "花譜×佐倉綾音",
+  "t": "あさひ",
   "kind": "本家",
   "g": "J-POP",
   "date": "2021-12-08T11:00:14Z",
@@ -243785,7 +243781,7 @@
   "uploaderId": "UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "uploader": "花譜 -KAF-",
   "descHead": "花譜がリアルのアーティスト&コンポーザーを中心としたコラボレーション企画「組曲」を始動。\n第三弾コラボはカンザキイオリ楽曲提供による花譜×佐倉綾音のデュエット曲「あさひ」を12/8配信リリース。\n\n────────────\n組曲第三弾\n花譜×佐倉綾音\n「あさひ」\n2021年12月8日配信リリース\n\n歌唱／花譜・佐倉綾音\n作詞・作曲・編曲／カンザキイオリ\n\nDirector：TOS, reika（A4A）\nProducer：TOS（A4A）\nCG Design：reika（A4A）\nAssistant Director：Ayako Takahashi（A4A）\nCG Animation：Tohj",
-  "p": "花譜",
+  "p": "花譜×佐倉綾音",
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "firstSeen": "2026-10-27T14:07:12.832Z",
   "seed": true
@@ -254588,7 +254584,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=2BWdQcAvP9k",
   "title": "花譜 #83「海に化ける」【オリジナルMV】",
-  "t": "花譜",
+  "t": "海に化ける",
   "kind": "本家",
   "g": "J-POP",
   "date": "2021-06-30T11:00:11Z",
@@ -256884,7 +256880,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=4_fvGiulqk8",
   "title": "花譜 #80「例えば」【オリジナルMV】",
-  "t": "花譜",
+  "t": "例えば",
   "kind": "本家",
   "g": "アニソン",
   "date": "2021-05-19T11:00:17Z",
@@ -256905,8 +256901,7 @@
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "animeDesc": 1,
   "firstSeen": "2026-10-27T14:07:12.829Z",
-  "seed": true,
-  "dup": "yt:2BWdQcAvP9k"
+  "seed": true
  },
  {
   "id": "yt:mkP5Myd-YZU",
@@ -272284,7 +272279,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=V0Olmwnnpj8",
   "title": "花譜 #58「アンサー」【オリジナルMV】",
-  "t": "花譜",
+  "t": "アンサー",
   "kind": "本家",
   "g": "アニソン",
   "date": "2020-07-08T12:00:11Z",
@@ -272309,8 +272304,7 @@
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "animeDesc": 1,
   "firstSeen": "2026-10-27T14:07:12.835Z",
-  "seed": true,
-  "dup": "yt:2BWdQcAvP9k"
+  "seed": true
  },
  {
   "id": "yt:Ur0K2WA67jw",
@@ -273717,7 +273711,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=3Dr91z1-Iug",
   "title": "花譜 #56「戸惑いテレパシー」 【オリジナルMV】",
-  "t": "花譜",
+  "t": "戸惑いテレパシー",
   "kind": "本家",
   "g": "J-POP",
   "date": "2020-06-08T09:00:09Z",
@@ -273743,8 +273737,7 @@
   "p": "花譜",
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "firstSeen": "2026-10-27T14:07:12.839Z",
-  "seed": true,
-  "dup": "yt:2BWdQcAvP9k"
+  "seed": true
  },
  {
   "id": "yt:YC6bk3e-SEo",
@@ -275284,7 +275277,7 @@
   "src": "youtube",
   "url": "https://www.youtube.com/watch?v=bmptCjSFEfg",
   "title": "花譜 #57「危ノーマル」 【オリジナルMV】",
-  "t": "花譜",
+  "t": "危ノーマル",
   "kind": "本家",
   "g": "J-POP",
   "date": "2020-05-11T11:00:12Z",
@@ -275309,8 +275302,7 @@
   "p": "花譜",
   "a": "youtube:UCQ1U65-CQdIoZ2_NA4Z4F7A",
   "firstSeen": "2026-10-27T14:07:12.831Z",
-  "seed": true,
-  "dup": "yt:2BWdQcAvP9k"
+  "seed": true
  },
  {
   "id": "yt:kzdJkT4kp-A",
