@@ -42,6 +42,7 @@ export function isNotSong(title = "") {
   if (/MMD/i.test(title)) return true;
   if (/楽譜/.test(title)) return true;   // ピアノ楽譜の演奏動画
   if (/解説して(み|ま)/.test(title)) return true;   // 解説動画
+  if (/オルゴール|ピアノ採譜|採譜】|Music Video Compilation/i.test(title)) return true;   // オルゴール・採譜のアレンジ動画、MV のまとめ動画
   // 公式チャンネルの、曲ではない動画（バラエティ・CM・インタビュー・メイキング・vlog・リアクション・密着・告知など）
   if (/休憩中|【(?!太鼓)[^】]*の達人】|コラボCM|テレビCM|\bTVCM\b|CM\s*\d{2}秒|談話|Imagine the culture|メイキング|making of|behind the scenes|\bvlog\b|ビハインド|オフショット|インタビュー|\binterview\b|\bteaser\b|ティザー|予告編|\btrailer\b|ダイジェスト|生配信|配信アーカイブ|リアクション|\breaction\b|密着|ドキュメンタリー|documentary|\bunboxing\b|開封/i.test(title)) return true;
   // テレビ番組の歌唱（うたコン・SONGS）や出演者のメッセージ、路上ライブの撮影（歌うま）、吹奏楽・ヴァイオリンの演奏、アルバムのクロスフェード、音ゲーのプレイ動画は曲そのものではない
@@ -601,6 +602,8 @@ export function classify(video, { fallbackGenre = "その他" } = {}) {
     item.animeDesc = 1;
     if (video.src === "youtube" && item.kind === "本家" && (item.g === "J-POP" || item.g === "その他")) item.g = "アニソン";
   }
+  // アイドル・音楽のゲームやアニメの企画の曲（学園アイドルマスターの初星学園、ラブライブ！、ウマ娘、バンドリ、プリキュアなど）はアニソン
+  if (item.kind === "本家" && item.g !== "ボカロ" && /初星学園|HATSUBOSHI GAKUEN|学園アイドルマスター|学マス|アイドルマスター|IDOLM@STER|ラブライブ|Love\s*Live!|AiScReam|ウマ娘|BanG Dream|バンドリ|プリキュア|アイカツ|プリパラ/i.test(`${video.title} ${video.uploader || ""}`)) item.g = "アニソン";
   // ディズニー公式チャンネルの映画の曲（「(From『アナと雪の女王』)」など）はアニソン
   if (video.src === "youtube" && item.kind === "本家" && /disney/i.test(video.uploader || "") && /From\s*[『「]|アナと雪の女王/i.test(video.title)) item.g = "アニソン";
   // 説明文の最初に「〇〇書き下ろし楽曲のセルフカバーです」とある YouTube の動画（ゲームなどに提供した曲を作者本人が歌ったもの）。

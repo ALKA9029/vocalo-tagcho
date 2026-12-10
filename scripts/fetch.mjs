@@ -693,7 +693,8 @@ async function fetchXHandles(items) {
   const store = await readJson("data/x-handles.json", { ch: {}, v: {} });
   const covers = items.filter(i => i.kind === "本家" && songIds.has(i.id) && i.uploaderId);
   const fresh = k => store.ch[k] && (Date.parse(today) - Date.parse(store.ch[k].at)) / 864e5 < 30;
-  const BAD = /^(intent|share|home|hashtag|search|i|explore|settings|messages|notifications)$/i;
+  // （THE FIRST TAKE のような、いろんなアーティストの動画を上げるチャンネルのアカウントは作者ではないので使わない）
+  const BAD = /^(intent|share|home|hashtag|search|i|explore|settings|messages|notifications|the_firsttake)$/i;
   const handleIn = text => { const hs = [...new Set([...String(text || "").matchAll(/(?:twitter\.com|x\.com)\/(?:#!\/)?@?([A-Za-z0-9_]{1,15})(?![A-Za-z0-9_])/gi)].map(m => m[1]).filter(h => !BAD.test(h)).map(h => h.toLowerCase()))];
     return hs.length === 1 ? hs[0] : null; };
   const key = process.env.YOUTUBE_API_KEY;
