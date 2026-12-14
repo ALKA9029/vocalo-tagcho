@@ -175646,7 +175646,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-12-13T15:05:35.804Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -258475,7 +258475,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-12-13T15:05:35.803Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -277846,7 +277846,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-12-13T15:05:35.805Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -304889,7 +304889,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-12-13T15:05:35.804Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -316069,7 +316069,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-11-27T15:06:35.886Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -318313,7 +318313,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-11-27T15:06:35.886Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -461609,7 +461609,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-11-27T15:06:35.885Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -499920,7 +499920,7 @@
   "req": "yt:yT_ylSCgY6Q",
   "firstSeen": "2026-11-27T15:06:35.885Z",
   "seed": true,
-  "of": "yt:_4BLiOP1aaY",
+  "of": "yt:yT_ylSCgY6Q",
   "ofLocked": true
  },
  {
@@ -506507,9 +506507,11 @@
   "a": "youtube:UCOfESRUR5duQ2hMnTQ4oqhA",
   "firstSeen": "2026-10-09T12:20:22.332Z",
   "seed": true,
+  "rm": "yt:_4BLiOP1aaY",
+  "rv": "feat. 初音ミク",
   "gFixed": "J-POP",
-  "vdb": 50721,
-  "dup": "yt:_4BLiOP1aaY"
+  "rmFixed": true,
+  "vdb": 50721
  },
  {
   "id": "nico:sm23051233",
