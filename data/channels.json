@@ -162,6 +162,13 @@
   "lastHit": "2026-12-11T10:00:34Z"
  },
  {
+  "id": "UCFgDIWJn7efUcJW3VAHKBqQ",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "巡巡",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-11T10:00:08Z"
+ },
+ {
   "id": "UCQmx3k_x1C7glIjaJkkXZkw",
   "added": "2026-12-07T15:06:45.509Z",
   "name": "Kiko ",
@@ -1480,14 +1487,6 @@
   "pinned": true
  },
  {
-  "id": "UCAwt148qKLXzPF3LHfN76Bw",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "Guiano",
-  "genre": "ボカロ",
-  "lastHit": "2026-10-08T10:00:11Z",
-  "pinned": true
- },
- {
   "id": "UCWPDq5P9K2hNKFaN5WSfclw",
   "added": "2026-11-21T15:07:03.488Z",
   "name": "HANA official",
@@ -1501,6 +1500,14 @@
   "name": "KO1KEYZ",
   "genre": "J-POP",
   "lastHit": "2026-12-14T12:00:08Z"
+ },
+ {
+  "id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "Towa Ch. 常闇トワ",
+  "genre": "アニソン",
+  "lastHit": "2026-12-14T12:00:06Z",
+  "pinned": true
  },
  {
   "id": "UCNMbL86u5LBeO_BWHp5pJ5g",
@@ -1573,6 +1580,14 @@
   "pinned": true
  },
  {
+  "id": "UCjooy4G0O8D-4KkE1SWr5Jg",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "ファム・ファタル - (f)EMME FATALE music-channel",
+  "genre": "J-POP",
+  "lastHit": "2026-12-13T10:00:00Z",
+  "pinned": true
+ },
+ {
   "id": "UCr7KCeTUzCFzADVYG-PF9DA",
   "added": "2026-12-08T15:18:27.764Z",
   "name": "青木隆治プレミアムチャンネル",
@@ -1588,11 +1603,27 @@
   "pinned": true
  },
  {
+  "id": "UCOTR1tcOAhjgi6YukrPpZxg",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "まふまふちゃんねる",
+  "genre": "アニソン",
+  "lastHit": "2026-12-13T08:59:32Z",
+  "pinned": true
+ },
+ {
   "id": "UCsmXiDP8S40uBeJYxvyulmA",
   "added": "2026-10-26T21:49:00.972Z",
   "name": "JO1",
   "genre": "アニソン",
   "lastHit": "2026-12-13T08:59:24Z",
+  "pinned": true
+ },
+ {
+  "id": "UCH-SLA_jpPhM2lzdZjZDxjQ",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "音ノ瀬らこ / Otonose Raco",
+  "genre": "アニソン",
+  "lastHit": "2026-12-12T12:00:10Z",
   "pinned": true
  },
  {
@@ -1963,6 +1994,14 @@
   "pinned": true
  },
  {
+  "id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "Botan Ch.獅白ぼたん",
+  "genre": "J-POP",
+  "lastHit": "2026-12-10T09:00:08Z",
+  "pinned": true
+ },
+ {
   "id": "UCfICTP3ps3JNVkdqzI7J8HA",
   "added": "2026-12-12T15:08:52.149Z",
   "name": "TsukishiroYashiro Ch. つきしろ やしろ。【とぅるりぷ】",
@@ -2131,6 +2170,13 @@
   "genre": "アニソン",
   "lastHit": "2026-12-08T12:00:27Z",
   "pinned": true
+ },
+ {
+  "id": "UC-jQDJrAvJfiEcxFToc5eBA",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "子麦粉@セブプラ",
+  "genre": "アニソン",
+  "lastHit": "2026-12-08T11:15:06Z"
  },
  {
   "id": "UCcx3crxPFi006DUhb_YU-tw",
@@ -2949,49 +2995,5 @@
   "name": "舞乃空【️MANOA】",
   "genre": "J-POP",
   "lastHit": "2026-11-30T09:00:20Z"
- },
- {
-  "id": "UCj0c1jUr91dTetIQP2pFeLA",
-  "added": "2026-11-30T15:08:01.199Z",
-  "name": "유즈하 리코 YUZUHA RIKO",
-  "genre": "アニソン",
-  "lastHit": "2026-11-30T08:00:50Z",
-  "pinned": true
- },
- {
-  "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-  "added": "2026-11-01T21:52:11.888Z",
-  "name": "Hakos Baelz Ch. hololive",
-  "genre": "アニソン",
-  "lastHit": "2026-11-29T15:00:07Z",
-  "pinned": true
- },
- {
-  "id": "UC8SJPcLpIM3x8RdBJFfiluw",
-  "added": "2026-12-04T15:06:53.220Z",
-  "name": "魁星 / Kaisei【にじさんじ】",
-  "genre": "J-POP",
-  "lastHit": "2026-11-29T13:30:10Z"
- },
- {
-  "id": "UCXSi7mkwy5_2d7Iwpl7HwDQ",
-  "added": "2026-11-30T15:08:01.199Z",
-  "name": "小林達明a.k.aぼっとん",
-  "genre": "J-POP",
-  "lastHit": "2026-11-29T13:23:59Z"
- },
- {
-  "id": "UC64Qf9294_6lHJR_HG6TOzw",
-  "added": "2026-12-05T15:07:20.764Z",
-  "name": "宮守ゆり",
-  "genre": "J-POP",
-  "lastHit": "2026-11-29T12:30:06Z"
- },
- {
-  "id": "UC_R96VlU4rgjZ0IPF9HJqBg",
-  "added": "2026-12-01T15:08:01.931Z",
-  "name": "ガキの世界で歌う人生",
-  "genre": "アニソン",
-  "lastHit": "2026-11-29T11:28:38Z"
  }
 ]
