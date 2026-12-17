@@ -110,11 +110,11 @@
   },
   "yt:UCkB8HnJSDSJ2hkLQFUc-YrQ": {
    "h": null,
-   "at": "2026-11-11"
+   "at": "2026-12-18"
   },
   "yt:UCpFgmZm65yOU5X-hmWkWjuw": {
    "h": null,
-   "at": "2026-11-11"
+   "at": "2026-12-18"
   },
   "yt:UCi_AquB9uaI3-9xXkuWG7IQ": {
    "h": null,
@@ -206,7 +206,7 @@
   },
   "yt:UCft5HulDeuKloukyShxyOZA": {
    "h": null,
-   "at": "2026-11-12"
+   "at": "2026-12-18"
   },
   "yt:UCBR4N5DkgDt3PLTcfJB1iiw": {
    "h": null,
@@ -294,7 +294,7 @@
   },
   "yt:UCR1zT1s524Hbc85bdvno_8w": {
    "h": null,
-   "at": "2026-11-15"
+   "at": "2026-12-18"
   },
   "yt:UCu33JdVED-0vqaNyw_bCTKg": {
    "h": null,
@@ -310,7 +310,7 @@
   },
   "yt:UCRIgIJQWuBJ0Cv_VlU3USNA": {
    "h": null,
-   "at": "2026-11-16"
+   "at": "2026-12-18"
   },
   "yt:UC2tN8yIRVdZ8-Ig2REhPPWg": {
    "h": null,
@@ -1047,15 +1047,29 @@
   "nico:432349": {
    "h": "kikuo_sound",
    "at": "2026-12-17"
+  },
+  "yt:UCziN0SyXTx509xX3-s1gK4A": {
+   "h": null,
+   "at": "2026-12-18"
+  },
+  "nico:53435803": {
+   "h": "yurrycanon",
+   "at": "2026-12-18"
+  },
+  "nico:28540911": {
+   "h": "hinataew",
+   "at": "2026-12-18"
   }
  },
  "v": {
-  "yt:LKqgY0VKZX4": "egoist_2039",
-  "yt:CSJTVDxHPGY": "shimon0518",
-  "yt:sem3UU-EQJs": "officialhige",
-  "nico:sm20410104": "kikuo_sound",
-  "yt:my7Rtb6ToZ4": "tmr15",
-  "yt:YQSS7SgGia8": "134r_official"
+  "yt:zz2a9Q2Wru0": "kinggnu_jp",
+  "yt:JizcHOTJgaA": "aoringohuzin",
+  "yt:y10b0mmtGNY": "chinozo_",
+  "yt:pkoxFpmiCWo": "officialhige",
+  "yt:kiTn9pgnj8I": "indigo_la_end",
+  "yt:iBFa98VMh2A": "kirai_dark",
+  "nico:sm31592413": "yurrycanon",
+  "nico:sm21872292": "hinataew"
  },
  "s": {
   "yt:OoZXg9Bk3NU": {
@@ -1064,7 +1078,7 @@
   },
   "yt:zz2a9Q2Wru0": {
    "h": "kinggnu_jp",
-   "at": "2026-11-11"
+   "at": "2026-12-18"
   },
   "yt:MjeiIal1ZR0": {
    "h": "aoringohuzin",
@@ -2561,6 +2575,38 @@
   "yt:YQSS7SgGia8": {
    "h": "134r_official",
    "at": "2026-12-17"
+  },
+  "yt:JizcHOTJgaA": {
+   "h": "aoringohuzin",
+   "at": "2026-12-18"
+  },
+  "yt:VdHDAUig2_Q": {
+   "h": null,
+   "at": "2026-12-18"
+  },
+  "yt:y10b0mmtGNY": {
+   "h": "chinozo_",
+   "at": "2026-12-18"
+  },
+  "yt:pkoxFpmiCWo": {
+   "h": "officialhige",
+   "at": "2026-12-18"
+  },
+  "yt:kiTn9pgnj8I": {
+   "h": "indigo_la_end",
+   "at": "2026-12-18"
+  },
+  "yt:TSJLrHRuZVc": {
+   "h": null,
+   "at": "2026-12-18"
+  },
+  "yt:iBFa98VMh2A": {
+   "h": "kirai_dark",
+   "at": "2026-12-18"
+  },
+  "yt:0F9RHJfiR9I": {
+   "h": null,
+   "at": "2026-12-18"
   }
  }
 }
