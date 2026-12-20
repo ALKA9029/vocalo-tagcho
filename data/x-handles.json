@@ -230,7 +230,7 @@
   },
   "yt:UCzh4yY8rl38knH33XpNqXbQ": {
    "h": null,
-   "at": "2026-11-13"
+   "at": "2026-12-21"
   },
   "yt:UC2JzylaIF8qeowc7-5VwwmA": {
    "h": null,
@@ -246,7 +246,7 @@
   },
   "nico:53610183": {
    "h": null,
-   "at": "2026-11-13"
+   "at": "2026-12-21"
   },
   "nico:317063": {
    "h": null,
@@ -402,7 +402,7 @@
   },
   "yt:UCG8MvaPCa2ecKH3GZyFxduA": {
    "h": null,
-   "at": "2026-11-17"
+   "at": "2026-12-21"
   },
   "yt:UCE0uNSkGhhsNMwAZcIQY7rw": {
    "h": null,
@@ -1091,14 +1091,29 @@
   "nico:21788239": {
    "h": "harirozeo",
    "at": "2026-12-20"
+  },
+  "yt:UCI7ktPB6toqucpkkCiolwLg": {
+   "h": null,
+   "at": "2026-12-21"
+  },
+  "yt:UCau2TkNdpchre6JG6EjJqUg": {
+   "h": null,
+   "at": "2026-12-21"
+  },
+  "nico:10821010": {
+   "h": null,
+   "at": "2026-12-21"
   }
  },
  "v": {
-  "yt:-zsYJTSw_V0": "aoringohuzin",
-  "nico:sm43010358": "maretu01",
-  "yt:YZxHTW5sJu4": "rim_virtual",
-  "yt:tQWMArNo9F0": "vinegar_vinegar",
-  "nico:sm18687659": "harirozeo"
+  "yt:tpFDnOnOdSQ": "milk_info",
+  "yt:nvQN56D8RYo": "yuika_singuitar",
+  "yt:CFLR9HiEBa4": "panpianoatelier",
+  "yt:kIWBIzCVUvM": "namaenai0709",
+  "yt:94k03l8yKIA": "egoist_2039",
+  "nico:sm39472262": "7kiso_nakiso",
+  "yt:OVKKtwDReEA": "aimyongtter",
+  "nico:sm24862460": "kee_no"
  },
  "s": {
   "yt:OoZXg9Bk3NU": {
@@ -1439,7 +1454,7 @@
   },
   "yt:OVKKtwDReEA": {
    "h": "aimyongtter",
-   "at": "2026-11-17"
+   "at": "2026-12-21"
   },
   "yt:WiUjG9fF3zw": {
    "h": "_mitchiem",
@@ -2712,6 +2727,42 @@
   "yt:bDKWkleZoxI": {
    "h": null,
    "at": "2026-12-20"
+  },
+  "yt:tpFDnOnOdSQ": {
+   "h": "milk_info",
+   "at": "2026-12-21"
+  },
+  "yt:cirDXY3CkSk": {
+   "h": null,
+   "at": "2026-12-21"
+  },
+  "yt:CFLR9HiEBa4": {
+   "h": "panpianoatelier",
+   "at": "2026-12-21"
+  },
+  "yt:fgSXAKsq-Vo": {
+   "h": null,
+   "at": "2026-12-21"
+  },
+  "yt:kIWBIzCVUvM": {
+   "h": "namaenai0709",
+   "at": "2026-12-21"
+  },
+  "yt:94k03l8yKIA": {
+   "h": "egoist_2039",
+   "at": "2026-12-21"
+  },
+  "nico:sm39472262": {
+   "h": "7kiso_nakiso",
+   "at": "2026-12-21"
+  },
+  "yt:ExgmZXYUh6M": {
+   "h": null,
+   "at": "2026-12-21"
+  },
+  "nico:sm24862460": {
+   "h": "kee_no",
+   "at": "2026-12-21"
   }
  }
 }
