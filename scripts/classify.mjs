@@ -30,7 +30,10 @@ export function normalize(s = "") {
 const hasTag = (tags, list) => tags.some(t => list.some(x => normalize(t) === normalize(x)));
 
 // カラオケ（ニコカラ・Off Vocal）など、曲そのものではない動画
-export const isKaraoke = title => /ニコカラ|off ?vocal|カラオケ|instrumental|インスト/i.test(title || "") || isNotSong(title);
+// ピアノなどで弾いているだけのチャンネル（歌が入っていないカバー演奏）。タイトルに「ピアノ」と書かないことが多いのでチャンネルで見分ける
+const INSTRUMENTAL_CH = /piano|ピアノ|^marasy|まらしぃ|^よみぃ|CANACANA|けいちゃん|Keichan|ハラミちゃん|Animenz/i;
+export const isKaraoke = (title, uploader = "") => /ニコカラ|off ?vocal|カラオケ|instrumental|インスト/i.test(title || "") || isNotSong(title)
+  || (INSTRUMENTAL_CH.test(uploader || "") && !/オリジナル|original/i.test(title || ""));
 
 // 曲ではない動画：ショート、ティザー、メイキング、ご報告、企画・バラエティ動画、「〜www」で終わる雑談系など。
 // ただし題名（# より前）に「歌ってみた」などがあれば曲として残す（【寝下呂企画】〇〇を歌ってみた など）

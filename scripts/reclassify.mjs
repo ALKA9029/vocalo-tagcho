@@ -6,7 +6,7 @@ import { classify, linkCovers, toSite, isKaraoke, singerCore, normalize, fixReqS
 const path = p => new URL("../" + p, import.meta.url);
 const overrides = JSON.parse(await readFile(path("data/overrides.json"), "utf8").catch(() => "{}"));
 // overrides.json で "skip": 1 にした動画（取り込まないと決めたもの）も外す
-const items = JSON.parse(await readFile(path("data/songs.json"), "utf8")).filter(i => !isKaraoke(i.title) && !overrides[i.id]?.skip);
+const items = JSON.parse(await readFile(path("data/songs.json"), "utf8")).filter(i => !isKaraoke(i.title, i.uploader) && !overrides[i.id]?.skip);
 
 const byIdOld = new Map(items.map(i => [i.id, i]));
 const out = items.map(old => {

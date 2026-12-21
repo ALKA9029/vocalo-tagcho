@@ -432,7 +432,7 @@ async function lookupOriginalsYouTube(items) {
       const official = OFFICIAL_CH.test(ch) || (artist && normalize(ch).includes(normalize(artist)));
       if (!official || Number(v.statistics?.viewCount || 0) < (cfg.minViews || 30000)) continue;
       const item = ytItem(v, c.g);
-      if (isKaraoke(item.title)) continue;
+      if (isKaraoke(item.title, item.uploader)) continue;
       const it = classify(item, { fallbackGenre: c.g });
       if (it.kind === "本家" && normalize(it.t) === normalize(c.t)) { hit = { ...item, seed: true }; break; }
     }
@@ -916,7 +916,7 @@ const overrides = await readJson("data/overrides.json", {});
 let statsOnly = 0;
 for (const v of videos) {
   if (v.linkOnly) { const prev = existing.get(v.id); if (prev) { prev.req = v.req; prev.of = v.req; prev.ofLocked = true; } continue; }
-  if (isKaraoke(v.title) || overrides[v.id]?.skip) continue;
+  if (isKaraoke(v.title, v.uploader) || overrides[v.id]?.skip) continue;
   if (v.updateOnly) {
     const prev = existing.get(v.id);
     if (prev) { prev.views = v.views ?? prev.views; prev.likes = v.likes ?? prev.likes; statsOnly++; }
