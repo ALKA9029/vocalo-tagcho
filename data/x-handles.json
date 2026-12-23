@@ -326,7 +326,7 @@
   },
   "yt:UCN1YNkQdGzJTtHZAQO7uxcQ": {
    "h": null,
-   "at": "2026-11-16"
+   "at": "2026-12-23"
   },
   "yt:UClxXuM2m0rIL9VCA1ds9HqA": {
    "h": "neru_sleep",
@@ -410,7 +410,7 @@
   },
   "yt:UCQcgalEA0caSwuO5x_rBEoQ": {
    "h": null,
-   "at": "2026-11-17"
+   "at": "2026-12-23"
   },
   "nico:32260190": {
    "h": "mikanseip",
@@ -454,7 +454,7 @@
   },
   "yt:UCGGY3oTOQ9g9FCu9hLFJsqw": {
    "h": null,
-   "at": "2026-11-20"
+   "at": "2026-12-23"
   },
   "yt:UC80ttKvARb7Gslo7AgPOZeA": {
    "h": null,
@@ -478,7 +478,7 @@
   },
   "yt:UCRlRgAguUGfWD4EDfBUls4w": {
    "h": null,
-   "at": "2026-11-21"
+   "at": "2026-12-23"
   },
   "yt:UCFPb0Vc0Cjd3MpDOlHPQoPQ": {
    "h": null,
@@ -542,7 +542,7 @@
   },
   "yt:UCNMG8dXjgqxS94dHljP9duQ": {
    "h": null,
-   "at": "2026-11-22"
+   "at": "2026-12-23"
   },
   "yt:UCcTueFdDQqmC_q8O8myVHXA": {
    "h": null,
@@ -1143,14 +1143,34 @@
   "nico:24882114": {
    "h": null,
    "at": "2026-12-23"
+  },
+  "yt:UC0xPYkeHPlV7IZUn0lbZZXQ": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "yt:UCAp7biVgschwGLlBTzncB2g": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "nico:2303203": {
+   "h": null,
+   "at": "2026-12-23"
   }
  },
  "v": {
+  "yt:mXIZegOr37g": "nantomo_komatta",
+  "yt:xoVW3S-V-Ts": "dai2noyuyuta",
+  "yt:X3eAHtIwBI4": "xoxleoxox",
   "yt:su5o63BnOUM": "ryokushaka",
   "yt:fqYFkPeYqoI": "sawano_nzk",
   "nico:sm34359096": "8_prince",
+  "yt:F0Si5cKo0og": "bluen_official",
+  "yt:-VKIqrvVOpo": "nbuna_staff",
   "yt:y3yyYYLyVzw": "_mitchiem",
-  "nico:sm22349544": "gigamozuku"
+  "nico:sm22349544": "gigamozuku",
+  "nico:sm12695779": "buriru",
+  "yt:AV-gYE_eKFM": "miyuki_staff",
+  "yt:im2b4ZVwjzY": "gre4nboyz_"
  },
  "s": {
   "yt:OoZXg9Bk3NU": {
@@ -2883,6 +2903,50 @@
   },
   "nico:sm19125328": {
    "h": null,
+   "at": "2026-12-23"
+  },
+  "yt:7iVgomOU4Kk": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "yt:mXIZegOr37g": {
+   "h": "nantomo_komatta",
+   "at": "2026-12-23"
+  },
+  "yt:xoVW3S-V-Ts": {
+   "h": "dai2noyuyuta",
+   "at": "2026-12-23"
+  },
+  "yt:8pvOa19gky8": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "yt:X3eAHtIwBI4": {
+   "h": "xoxleoxox",
+   "at": "2026-12-23"
+  },
+  "yt:gB3gUq5A1W0": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "yt:F0Si5cKo0og": {
+   "h": "bluen_official",
+   "at": "2026-12-23"
+  },
+  "yt:-VKIqrvVOpo": {
+   "h": "nbuna_staff",
+   "at": "2026-12-23"
+  },
+  "yt:3LVAmMxICoA": {
+   "h": null,
+   "at": "2026-12-23"
+  },
+  "nico:sm12695779": {
+   "h": "buriru",
+   "at": "2026-12-23"
+  },
+  "yt:im2b4ZVwjzY": {
+   "h": "gre4nboyz_",
    "at": "2026-12-23"
   }
  }
