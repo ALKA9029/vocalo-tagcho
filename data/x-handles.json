@@ -382,7 +382,7 @@
   },
   "nico:11912389": {
    "h": "wowaka",
-   "at": "2026-11-16"
+   "at": "2026-12-25"
   },
   "nico:2197196": {
    "h": null,
@@ -466,7 +466,7 @@
   },
   "yt:UC4YT50DP7hbMsor8FmyEPMw": {
    "h": null,
-   "at": "2026-11-20"
+   "at": "2026-12-25"
   },
   "yt:UCvy_1uRgNNu-h3JJCJOGfpw": {
    "h": null,
@@ -1155,17 +1155,33 @@
   "nico:2303203": {
    "h": null,
    "at": "2026-12-23"
+  },
+  "yt:UC5jLCyltbnart3k4iLFQvZg": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "nico:1653063": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "nico:277801": {
+   "h": "tuna_maru",
+   "at": "2026-12-25"
+  },
+  "nico:1690174": {
+   "h": "yayoi_0622",
+   "at": "2026-12-25"
   }
  },
  "v": {
-  "yt:mXIZegOr37g": "nantomo_komatta",
-  "yt:xoVW3S-V-Ts": "dai2noyuyuta",
-  "yt:X3eAHtIwBI4": "xoxleoxox",
-  "yt:F0Si5cKo0og": "bluen_official",
-  "yt:-VKIqrvVOpo": "nbuna_staff",
-  "nico:sm12695779": "buriru",
-  "yt:AV-gYE_eKFM": "miyuki_staff",
-  "yt:im2b4ZVwjzY": "gre4nboyz_"
+  "yt:r5XGepExNQ8": "milet_music",
+  "yt:IsFs06cw-gY": "backnumberstaff",
+  "nico:sm32492001": "gyari_",
+  "yt:a_rrj1Xh5LI": "nulut",
+  "yt:lvHw9PqaQD0": "fhana_info",
+  "nico:sm14703600": "tuna_maru",
+  "nico:sm8430328": "yayoi_0622",
+  "nico:sm8082467": "wowaka"
  },
  "s": {
   "yt:OoZXg9Bk3NU": {
@@ -2943,6 +2959,42 @@
   "yt:im2b4ZVwjzY": {
    "h": "gre4nboyz_",
    "at": "2026-12-23"
+  },
+  "yt:x6nwL-NSQaw": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:r5XGepExNQ8": {
+   "h": "milet_music",
+   "at": "2026-12-25"
+  },
+  "yt:qDL3zhB8-MM": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:IsFs06cw-gY": {
+   "h": "backnumberstaff",
+   "at": "2026-12-25"
+  },
+  "yt:DFOcMPhZ7ew": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "nico:sm32492001": {
+   "h": "gyari_",
+   "at": "2026-12-25"
+  },
+  "yt:a_rrj1Xh5LI": {
+   "h": "nulut",
+   "at": "2026-12-25"
+  },
+  "yt:YcpFmrRAVoI": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:lvHw9PqaQD0": {
+   "h": "fhana_info",
+   "at": "2026-12-25"
   }
  }
 }
