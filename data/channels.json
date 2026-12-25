@@ -1,5 +1,13 @@
 [
  {
+  "id": "UCBjUVEhPdxnVKu83i6K2Eew",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "YASUHIRO(康寛)",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-25T11:00:07Z",
+  "pinned": true
+ },
+ {
   "id": "UCJwGWV914kBlV4dKRn7AEFA",
   "name": "Hatsune Miku",
   "added": "2026-10-09T12:06:54.468Z",
@@ -94,6 +102,13 @@
   "lastHit": "2026-12-22T13:41:56Z"
  },
  {
+  "id": "UCVkWQBhRG3kMOPBgTEXInVw",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "파샼",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-22T12:53:51Z"
+ },
+ {
   "id": "UCermf7vqBLEsYL-X_8gBcUg",
   "added": "2026-10-27T14:15:52.733Z",
   "name": "Firefly Music",
@@ -106,7 +121,7 @@
   "added": "2026-11-19T22:47:45.814Z",
   "name": "우타이노",
   "genre": "ボカロ",
-  "lastHit": "2026-12-22T08:00:12Z"
+  "lastHit": "2026-12-22T10:00:08Z"
  },
  {
   "id": "UCKqym7WZq6J6BDJqapiinxw",
@@ -161,6 +176,13 @@
   "pinned": true
  },
  {
+  "id": "UCAjubi52KyM-5X5QvO7LGQQ",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "halyu",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-20T10:00:39Z"
+ },
+ {
   "id": "UCbHjWXv8_58SK4NJSFVO9sA",
   "added": "2026-12-21T13:15:20.258Z",
   "name": "Ume&DID / Vocaloid",
@@ -210,6 +232,21 @@
   "name": "Chopil",
   "genre": "ボカロ",
   "lastHit": "2026-12-19T11:00:09Z"
+ },
+ {
+  "id": "UCWtcd0cbrCrHn83HbtMqQvw",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "dada",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-19T10:00:08Z",
+  "pinned": true
+ },
+ {
+  "id": "UCn1KPjkc7FwHPuTeyzhkjHg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "Miyamori Bungaku - Topic",
+  "genre": "ボカロ",
+  "lastHit": "2026-12-19T10:00:03Z"
  },
  {
   "id": "UCvfXglG2JCYF0CKoLTp-RpA",
@@ -1420,40 +1457,35 @@
   "lastHit": "2026-11-09T10:00:32Z"
  },
  {
-  "id": "UCvq3kUGY5Dbsdkr3DZx25Sw",
-  "added": "2026-10-09T12:20:22.450Z",
-  "name": "Giga",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-08T11:00:11Z",
+  "id": "UC9zY_E8mcAo_Oq772LEZq8Q",
+  "name": "THE FIRST TAKE",
+  "added": "2026-10-09T12:06:54.468Z",
+  "genre": "アニソン",
+  "lastHit": "2026-12-25T13:00:11Z",
   "pinned": true
  },
  {
-  "id": "UC7caOdRAwOYgZYhuXbG3Lvw",
-  "added": "2026-11-15T15:07:32.643Z",
-  "name": "K-co",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-08T10:50:38Z"
+  "id": "UCH-SLA_jpPhM2lzdZjZDxjQ",
+  "added": "2026-12-14T15:07:41.291Z",
+  "name": "音ノ瀬らこ / Otonose Raco",
+  "genre": "アニソン",
+  "lastHit": "2026-12-25T12:00:09Z",
+  "pinned": true
  },
  {
-  "id": "UC5r0vUPrROPAH954KDM2-Dg",
-  "added": "2026-11-11T15:08:37.767Z",
-  "name": "maso",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-08T10:19:31Z"
+  "id": "UCVpaaZ-p7GTTFEDR_NCnfNg",
+  "added": "2026-12-04T15:06:53.220Z",
+  "name": "成人男性三人組 Official",
+  "genre": "アニソン",
+  "lastHit": "2026-12-25T11:00:08Z",
+  "pinned": true
  },
  {
-  "id": "UCIQ0l1x6I9MH-ZD27iDGdGw",
-  "added": "2026-11-11T15:08:37.767Z",
-  "name": "ろん",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-08T10:00:08Z"
- },
- {
-  "id": "UCZTGc-L2cqki_wtazyhS42Q",
-  "added": "2026-11-10T15:05:23.320Z",
-  "name": "&23 / Tsumi",
-  "genre": "ボカロ",
-  "lastHit": "2026-11-07T11:00:06Z"
+  "id": "UC1vawzfbCnRpHT9SJ5pHlHw",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T10:30:08Z"
  },
  {
   "id": "UCA_t0trBs1Fcb6U4HeUGT4g",
@@ -1464,12 +1496,35 @@
   "pinned": true
  },
  {
+  "id": "UCMLf9DLMdTGLGzN7SSO_Urw",
+  "added": "2026-12-14T22:46:23.351Z",
+  "name": "K部長の私生活",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T10:00:16Z",
+  "pinned": true
+ },
+ {
+  "id": "UC_eeSpMBz8PG4ssdBPnP07g",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "네네코 마시로 NENEKO MASHIRO",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T09:30:10Z",
+  "pinned": true
+ },
+ {
   "id": "UCdOFJTdqeytxPttqDnWfS_A",
   "added": "2026-12-12T15:08:52.149Z",
   "name": "リアルピース",
   "genre": "J-POP",
   "lastHit": "2026-12-25T09:00:06Z",
   "pinned": true
+ },
+ {
+  "id": "UCciGlzdzKi6dXKhuM70862A",
+  "added": "2026-12-13T15:07:45.736Z",
+  "name": "みそら",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T08:30:07Z"
  },
  {
   "id": "UCsmXiDP8S40uBeJYxvyulmA",
@@ -1486,6 +1541,13 @@
   "genre": "J-POP",
   "lastHit": "2026-12-25T08:00:19Z",
   "pinned": true
+ },
+ {
+  "id": "UC_o3eX2yYb4m3HT_DhU4QlQ",
+  "added": "2026-12-19T15:08:21.076Z",
+  "name": "Amakusa Siro",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T08:00:12Z"
  },
  {
   "id": "UCAHVQ44O81aehLWfy9O6Elw",
@@ -1510,6 +1572,27 @@
   "genre": "アニソン",
   "lastHit": "2026-12-25T03:01:38Z",
   "pinned": true
+ },
+ {
+  "id": "UC3XrP1yEARz4_iFsmrdUfRA",
+  "added": "2026-12-17T15:08:38.169Z",
+  "name": "超特急",
+  "genre": "J-POP",
+  "lastHit": "2026-12-25T03:00:01Z"
+ },
+ {
+  "id": "UCQ3U5YJLWUr3VmQsO48jcQg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "Suchmos",
+  "genre": "J-POP",
+  "lastHit": "2026-12-24T22:00:32Z"
+ },
+ {
+  "id": "UCFtyinR2ZdvKK_Xgy07qXUg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "ミラン・ケストレル / Milan Kestrel 【にじさんじ】",
+  "genre": "J-POP",
+  "lastHit": "2026-12-24T14:00:06Z"
  },
  {
   "id": "UCMMOL-C2nE45X3GZQCGJJ6w",
@@ -1550,6 +1633,14 @@
   "lastHit": "2026-12-24T12:00:10Z"
  },
  {
+  "id": "UCMF_5h2OejEhVorTB02UUSg",
+  "added": "2026-11-29T15:07:37.025Z",
+  "name": "MAZZEL",
+  "genre": "アニソン",
+  "lastHit": "2026-12-24T12:00:09Z",
+  "pinned": true
+ },
+ {
   "id": "UCcA21_PzN1EhNe7xS4MJGsQ",
   "added": "2026-12-12T15:08:52.149Z",
   "name": "하나코 나나 HANAKO NANA",
@@ -1558,11 +1649,18 @@
   "pinned": true
  },
  {
-  "id": "UCMF_5h2OejEhVorTB02UUSg",
-  "added": "2026-11-29T15:07:37.025Z",
-  "name": "MAZZEL",
+  "id": "UCkex1wLTvYFnF0hfLXGE1kQ",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "鈴木優香",
+  "genre": "J-POP",
+  "lastHit": "2026-12-24T11:15:00Z"
+ },
+ {
+  "id": "UC7Gow-kNHq21oejSIDg9PAg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "幸祜 - KOKO -",
   "genre": "アニソン",
-  "lastHit": "2026-12-24T12:00:09Z",
+  "lastHit": "2026-12-24T11:00:33Z",
   "pinned": true
  },
  {
@@ -1582,11 +1680,27 @@
   "pinned": true
  },
  {
+  "id": "UCiMletJHhosC0P1jl3Hieaw",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "ツバサ【EL6】",
+  "genre": "J-POP",
+  "lastHit": "2026-12-24T10:30:02Z",
+  "pinned": true
+ },
+ {
   "id": "UCoittUFigMKOXsB0r2PgnCg",
   "added": "2026-12-09T15:16:51.028Z",
   "name": "レミオロメンofficial",
   "genre": "J-POP",
   "lastHit": "2026-12-24T10:00:19Z",
+  "pinned": true
+ },
+ {
+  "id": "UCxP9lRliG6xyAbx8Dp3OR1w",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "みこと",
+  "genre": "アニソン",
+  "lastHit": "2026-12-24T10:00:09Z",
   "pinned": true
  },
  {
@@ -1608,6 +1722,14 @@
   "id": "UCj0c1jUr91dTetIQP2pFeLA",
   "added": "2026-12-24T15:09:08.298Z",
   "name": "유즈하 리코 YUZUHA RIKO",
+  "genre": "アニソン",
+  "lastHit": "2026-12-24T09:00:07Z",
+  "pinned": true
+ },
+ {
+  "id": "UC7-N7MvN5muVIHqyQx9LFbA",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "メイカちゃんねる",
   "genre": "アニソン",
   "lastHit": "2026-12-24T09:00:07Z",
   "pinned": true
@@ -1675,19 +1797,18 @@
   "lastHit": "2026-12-23T13:00:25Z"
  },
  {
-  "id": "UC9zY_E8mcAo_Oq772LEZq8Q",
-  "name": "THE FIRST TAKE",
-  "added": "2026-10-09T12:06:54.468Z",
-  "genre": "アニソン",
-  "lastHit": "2026-12-23T13:00:09Z",
-  "pinned": true
- },
- {
   "id": "UCrtj7mTumU4Pg9sdzfGZm6Q",
   "added": "2026-12-21T15:07:52.234Z",
   "name": "アエギス / Aegis Channel【音大首席オペラVsinger】",
   "genre": "J-POP",
   "lastHit": "2026-12-23T12:34:43Z"
+ },
+ {
+  "id": "UCNY1wKBNjgSeJMV1LcyO8Xw",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "FUNKY MONKEY BΛBY'S",
+  "genre": "J-POP",
+  "lastHit": "2026-12-23T12:00:08Z"
  },
  {
   "id": "UCQMZpnnl9SCmplHGGVau-0w",
@@ -1703,6 +1824,14 @@
   "name": "コイノハザマ / 恋の狭間",
   "genre": "アニソン",
   "lastHit": "2026-12-23T11:00:23Z"
+ },
+ {
+  "id": "UCAeW1LipMgF16mgtl3WFUJg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "Aizawa channel",
+  "genre": "アニソン",
+  "lastHit": "2026-12-23T11:00:16Z",
+  "pinned": true
  },
  {
   "id": "UCWDA90eEvGBgtbOM997aStw",
@@ -1729,19 +1858,18 @@
   "pinned": true
  },
  {
+  "id": "UCXLroTeJx2AFiZ0bPGsbzZQ",
+  "added": "2026-12-09T15:16:51.028Z",
+  "name": "須野高校軽音部",
+  "genre": "アニソン",
+  "lastHit": "2026-12-23T10:00:30Z"
+ },
+ {
   "id": "UCu84IrpgLbmEelD7E_755QA",
   "added": "2026-12-10T10:53:14.196Z",
   "name": "シンガーNanao【アニソン歌ってみた】",
   "genre": "J-POP",
   "lastHit": "2026-12-23T10:00:20Z"
- },
- {
-  "id": "UCMLf9DLMdTGLGzN7SSO_Urw",
-  "added": "2026-12-14T22:46:23.351Z",
-  "name": "K部長の私生活",
-  "genre": "J-POP",
-  "lastHit": "2026-12-23T10:00:14Z",
-  "pinned": true
  },
  {
   "id": "UCrFREdqSkLslvG2BpYpZHmg",
@@ -1857,13 +1985,6 @@
   "pinned": true
  },
  {
-  "id": "UCXLroTeJx2AFiZ0bPGsbzZQ",
-  "added": "2026-12-09T15:16:51.028Z",
-  "name": "須野高校軽音部",
-  "genre": "アニソン",
-  "lastHit": "2026-12-22T10:00:24Z"
- },
- {
   "id": "UCCyBj7kgaiw_jWQ0uQOUDJQ",
   "added": "2026-11-11T15:08:37.767Z",
   "name": "カラオケキー検索",
@@ -1965,7 +2086,8 @@
   "added": "2026-12-22T15:08:22.326Z",
   "name": "pitaolap",
   "genre": "J-POP",
-  "lastHit": "2026-12-21T11:46:11Z"
+  "lastHit": "2026-12-21T11:46:11Z",
+  "pinned": true
  },
  {
   "id": "UCiuo3d1dEiYX7TRg5ty-65Q",
@@ -2145,11 +2267,25 @@
   "lastHit": "2026-12-19T23:50:13Z"
  },
  {
+  "id": "UC_fhIE6HZbRObJzjDu56M_w",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "PU Universe",
+  "genre": "J-POP",
+  "lastHit": "2026-12-19T22:00:23Z"
+ },
+ {
   "id": "UCuvrNKOwDfGkQ4EcIn9xNGQ",
   "added": "2026-12-22T15:08:22.326Z",
   "name": "いずもん",
   "genre": "J-POP",
   "lastHit": "2026-12-19T16:31:49Z"
+ },
+ {
+  "id": "UCk2E0dbAyEJWnrN2bbQOcbg",
+  "added": "2026-12-25T15:08:11.373Z",
+  "name": "NCT 127",
+  "genre": "J-POP",
+  "lastHit": "2026-12-19T13:00:14Z"
  },
  {
   "id": "UC34yDnq7cs_4TQZF9jCZuJA",
@@ -2332,14 +2468,6 @@
   "pinned": true
  },
  {
-  "id": "UCVpaaZ-p7GTTFEDR_NCnfNg",
-  "added": "2026-12-04T15:06:53.220Z",
-  "name": "成人男性三人組 Official",
-  "genre": "アニソン",
-  "lastHit": "2026-12-18T11:00:10Z",
-  "pinned": true
- },
- {
   "id": "UCwfgYoj8LuSwFU4U7UBoKDg",
   "added": "2026-12-20T15:08:11.379Z",
   "name": "redraw official",
@@ -2468,7 +2596,7 @@
   "id": "UC1SAwv3O3glVtPSHiPq7_9g",
   "added": "2026-12-18T15:08:29.220Z",
   "name": "黒うさぎ",
-  "genre": "J-POP",
+  "genre": "アニソン",
   "lastHit": "2026-12-17T11:00:10Z",
   "pinned": true
  },
@@ -2517,13 +2645,6 @@
   "lastHit": "2026-12-16T13:30:02Z"
  },
  {
-  "id": "UC3XrP1yEARz4_iFsmrdUfRA",
-  "added": "2026-12-17T15:08:38.169Z",
-  "name": "超特急",
-  "genre": "J-POP",
-  "lastHit": "2026-12-16T11:00:28Z"
- },
- {
   "id": "UCEYKJJvdi0uAld9ir3bhjMQ",
   "added": "2026-12-24T15:09:08.298Z",
   "name": "深影ルカ【よにんぐみ。】- Mikage Luca -",
@@ -2569,13 +2690,6 @@
   "genre": "J-POP",
   "lastHit": "2026-12-16T09:00:32Z",
   "pinned": true
- },
- {
-  "id": "UC_o3eX2yYb4m3HT_DhU4QlQ",
-  "added": "2026-12-19T15:08:21.076Z",
-  "name": "Amakusa Siro",
-  "genre": "J-POP",
-  "lastHit": "2026-12-16T07:21:20Z"
  },
  {
   "id": "UC6KEU5-KSTszEOOnAl8ZwPQ",
@@ -2841,117 +2955,5 @@
   "genre": "アニソン",
   "lastHit": "2026-12-13T09:30:10Z",
   "pinned": true
- },
- {
-  "id": "UCvordnpU03RYZQxXiIBuGVw",
-  "added": "2026-12-15T15:07:46.192Z",
-  "name": "とくみくす / ASOBI同盟",
-  "genre": "J-POP",
-  "lastHit": "2026-12-13T09:00:26Z",
-  "pinned": true
- },
- {
-  "id": "UCShhCnBdAL5nYpKrbL9JOTA",
-  "added": "2026-12-15T15:07:46.192Z",
-  "name": "ZOCX",
-  "genre": "J-POP",
-  "lastHit": "2026-12-13T09:00:25Z",
-  "pinned": true
- },
- {
-  "id": "UCqoMaSYmvOeF-grex0x_foA",
-  "added": "2026-12-19T15:08:21.076Z",
-  "name": "CuteSee",
-  "genre": "アニソン",
-  "lastHit": "2026-12-13T06:48:36Z"
- },
- {
-  "id": "UCAVN5dtZ4R24pKPFIi04i9A",
-  "added": "2026-11-30T15:08:01.199Z",
-  "name": "MissTune CHANNEL",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T18:12:21Z"
- },
- {
-  "id": "UC_cVsy2WNVlOb9H6BN-kSkg",
-  "added": "2026-12-18T15:08:29.220Z",
-  "name": "Adomination",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T13:05:47Z"
- },
- {
-  "id": "UCH-SLA_jpPhM2lzdZjZDxjQ",
-  "added": "2026-12-14T15:07:41.291Z",
-  "name": "音ノ瀬らこ / Otonose Raco",
-  "genre": "アニソン",
-  "lastHit": "2026-12-12T12:00:10Z",
-  "pinned": true
- },
- {
-  "id": "UCXE722tOwV64da9pFQE0Etg",
-  "added": "2026-12-15T15:07:46.192Z",
-  "name": "renée ノーベル平和P",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T11:00:38Z"
- },
- {
-  "id": "UCMtQ6sB4tGSKClhoo2i3Qzg",
-  "added": "2026-11-29T15:07:37.025Z",
-  "name": "dongdang",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T11:00:06Z",
-  "pinned": true
- },
- {
-  "id": "UCjET4BxCL8ncN5keCMt5I7Q",
-  "added": "2026-12-14T14:49:10.532Z",
-  "name": "Release - Topic",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T10:02:16Z"
- },
- {
-  "id": "UCzM_bDAYVgIF3ZRXiGVMLPg",
-  "added": "2026-12-13T15:07:45.736Z",
-  "name": "無音",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T10:00:40Z",
-  "pinned": true
- },
- {
-  "id": "UCGMG8BNfA8gsH9Rn_d_yW2A",
-  "added": "2026-12-05T15:07:20.764Z",
-  "name": "シクフォニ【SIXFONIA】",
-  "genre": "アニソン",
-  "lastHit": "2026-12-12T10:00:08Z",
-  "pinned": true
- },
- {
-  "id": "UCdivR7-lCLTL5yjYu6xsLqQ",
-  "added": "2026-12-04T15:06:53.220Z",
-  "name": "miyamura",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T10:00:06Z"
- },
- {
-  "id": "UCyzbm53iOR_o_PY43-7zpCA",
-  "added": "2026-12-16T15:09:00.211Z",
-  "name": "ナノ / NANO",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T09:00:11Z"
- },
- {
-  "id": "UC5HwceAVbRH7sKrmucI5onQ",
-  "added": "2026-12-03T15:07:53.813Z",
-  "name": "Penthouse",
-  "genre": "アニソン",
-  "lastHit": "2026-12-12T08:00:34Z",
-  "pinned": true
- },
- {
-  "id": "UCciGlzdzKi6dXKhuM70862A",
-  "added": "2026-12-13T15:07:45.736Z",
-  "name": "みそら",
-  "genre": "J-POP",
-  "lastHit": "2026-12-12T07:00:09Z"
  }
 ]
