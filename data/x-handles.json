@@ -174,7 +174,7 @@
   },
   "yt:UCcxM-DeSQMFyqjB8Y8zan7Q": {
    "h": null,
-   "at": "2026-11-11"
+   "at": "2026-12-25"
   },
   "yt:UCA-uTlDQLuBwwMc5xGS9deQ": {
    "h": null,
@@ -358,7 +358,7 @@
   },
   "yt:UCFXkDxCa_XVcNC7oOEw7U5g": {
    "h": null,
-   "at": "2026-11-16"
+   "at": "2026-12-25"
   },
   "yt:UCb4nKpOlWpZ-bbe-QANF51Q": {
    "h": null,
@@ -550,7 +550,7 @@
   },
   "yt:UCxKrjx1FDU81UXuwTgwYQHw": {
    "h": null,
-   "at": "2026-11-22"
+   "at": "2026-12-25"
   },
   "yt:UCm0qsuAG6RN2FYKZ_r1nPyg": {
    "h": null,
@@ -1171,16 +1171,35 @@
   "nico:1690174": {
    "h": "yayoi_0622",
    "at": "2026-12-25"
+  },
+  "yt:UCh808Mwjtm06YF7MivDW4_Q": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "nico:30201787": {
+   "h": "mix_destroy",
+   "at": "2026-12-25"
+  },
+  "nico:562367": {
+   "h": "nagimiso",
+   "at": "2026-12-25"
   }
  },
  "v": {
+  "yt:OHAjc-ayhus": "nbuna_staff",
   "yt:r5XGepExNQ8": "milet_music",
+  "yt:wUzvF5xm2C0": "nbuna_staff",
+  "yt:q2dbhaEEpiw": "egoist_2039",
+  "yt:e1xCOsgWG0M": "deco27",
   "yt:IsFs06cw-gY": "backnumberstaff",
+  "nico:sm33770519": "mix_destroy",
   "nico:sm32492001": "gyari_",
   "yt:a_rrj1Xh5LI": "nulut",
+  "yt:REE_S0aSqRw": "aquatimezstaff",
   "yt:lvHw9PqaQD0": "fhana_info",
   "nico:sm14703600": "tuna_maru",
   "nico:sm8430328": "yayoi_0622",
+  "nico:sm8089993": "nagimiso",
   "nico:sm8082467": "wowaka"
  },
  "s": {
@@ -1478,7 +1497,7 @@
   },
   "yt:jMKPYg0uhCI": {
    "h": null,
-   "at": "2026-11-16"
+   "at": "2026-12-25"
   },
   "yt:VPZK72W4Xxw": {
    "h": "backnumberstaff",
@@ -2994,6 +3013,38 @@
   },
   "yt:lvHw9PqaQD0": {
    "h": "fhana_info",
+   "at": "2026-12-25"
+  },
+  "yt:yiU0I0tvt6s": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:wUzvF5xm2C0": {
+   "h": "nbuna_staff",
+   "at": "2026-12-25"
+  },
+  "yt:O2nEirNPXPM": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:q2dbhaEEpiw": {
+   "h": "egoist_2039",
+   "at": "2026-12-25"
+  },
+  "yt:e1xCOsgWG0M": {
+   "h": "deco27",
+   "at": "2026-12-25"
+  },
+  "yt:6rlqEcgbbEI": {
+   "h": null,
+   "at": "2026-12-25"
+  },
+  "yt:REE_S0aSqRw": {
+   "h": "aquatimezstaff",
+   "at": "2026-12-25"
+  },
+  "yt:alJm_XRJyEY": {
+   "h": null,
    "at": "2026-12-25"
   }
  }
