@@ -472,9 +472,11 @@ await put("s/index.html", singerIndex()); urls.push("/s/");
   };
   const taken = new Set();
   // その日のネタを一度作ったら、曲データが変わっても（まとめ直しなどがあっても）同じ曲のままにする
-  const fromPrev = re => { const l = ((hist[today] || []).find(x => re.test(x.label))?.ids || []).map(id => byId.get(ALIAS[id] || id)).filter(i => i && i.kind === "本家" && playable(i)); return l.length ? l : null; };
+  // 別バージョン（THE FIRST TAKE・リミックスなど）はネタにしない。前に選んであった分は、元の曲に置きかえる
+  const toOrig = i => (i && i.rm && byId.get(i.rm)) || i;
+  const fromPrev = re => { const l = [...new Set(((hist[today] || []).find(x => re.test(x.label))?.ids || []).map(id => toOrig(byId.get(ALIAS[id] || id))))].filter(i => i && i.kind === "本家" && !i.rm && playable(i)); return l.length ? l : null; };
   const slot = (label, time, list) => { list.forEach(x => taken.add(x.i.id)); return { label, time, ids: list.map(x => x.i.id), list }; };
-  const orig = items.filter(i => i.kind === "本家");
+  const orig = items.filter(i => i.kind === "本家" && !i.rm);
   // 朝：ボカロ
   const morning = slot("朝：今日のボカロ曲", "8:00", (fromPrev(/ボカロ/) || take(orig.filter(i => i.g === "ボカロ"), 3, taken))
     .map(i => ({ i, text: songText("🌅 今日のボカロ曲", i, `#TagTune #ボカロ${i.v ? ` #${hashtag(i.v)}` : ""}`) })));
