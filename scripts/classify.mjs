@@ -45,6 +45,7 @@ export function isNotSong(title = "") {
   if (/MMD/i.test(title)) return true;
   if (/楽譜/.test(title)) return true;   // ピアノ楽譜の演奏動画
   if (/解説して(み|ま)/.test(title)) return true;   // 解説動画
+  if (/ビートセイバー|Beat\s*Saber|太鼓さん次郎|プレイ動画|【音ゲー】/i.test(title)) return true;   // 音ゲーのプレイ動画
   if (/オルゴール|ピアノ採譜|採譜】|Music Video Compilation/i.test(title)) return true;   // オルゴール・採譜のアレンジ動画、MV のまとめ動画
   // 公式チャンネルの、曲ではない動画（バラエティ・CM・インタビュー・メイキング・vlog・リアクション・密着・告知など）
   if (/休憩中|【(?!太鼓)[^】]*の達人】|コラボCM|テレビCM|\bTVCM\b|CM\s*\d{2}秒|談話|Imagine the culture|メイキング|making of|behind the scenes|\bvlog\b|ビハインド|オフショット|インタビュー|\binterview\b|\bteaser\b|ティザー|予告編|\btrailer\b|ダイジェスト|生配信|配信アーカイブ|リアクション|\breaction\b|密着|ドキュメンタリー|documentary|\bunboxing\b|開封/i.test(title)) return true;
