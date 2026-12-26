@@ -1092,8 +1092,11 @@ function hideTopicWithOfficial(items) {
   const chNames = new Set();
   for (const i of items) if (i.src === "youtube" && i.kind === "本家" && i.uploader && !/ - Topic$/.test(i.uploader)) chNames.add(normalize(i.uploader));
   const names = [...chNames];
+  // 隠すのは、同じ曲の公式の動画（ニコニコでも）がサイトにあるときだけ。公式がない曲は Topic の音源でも残す（JIN - Topic の「透明アンサー」など）
+  const officialT = new Set(items.filter(o => o.kind === "本家" && !/ - Topic$/.test(o.uploader || "") && o.t).map(o => normalize(o.t)));
   for (const i of items) {
     delete i.topicHidden;
+    if (!officialT.has(normalize(i.t || ""))) continue;
     if (i.src !== "youtube" || i.kind !== "本家" || !/ - Topic$/.test(i.uploader || "")) continue;
     const artist = normalize(i.uploader.replace(/ - Topic$/, ""));
     const alias = normalize(TOPIC_ALIAS[artist] || "");
@@ -1211,6 +1214,8 @@ export function linkCovers(items, vdb = {}) {
   fillCreators(items);
   fixCreatorNames(items);
   stripPerformerTail(items);
+  // 原曲を決めてあった歌ってみたで、その原曲がもうない（転載だったので外したなど）ものは、決め直す
+  { const ids = new Set(items.map(i => i.id)); for (const c of items) if (c.kind === "歌ってみた" && c.of && !ids.has(c.of)) { delete c.of; delete c.ofLocked; if (c.req && !ids.has(c.req)) delete c.req; } }
   applyVocaDB(items, vdb);
   singerOriginals(items);
   coverArtists(items);
